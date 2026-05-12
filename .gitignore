@@ -4,15 +4,13 @@ copy.bara.sky
 
 # 🔒 Security & Sensitive Files (Double protection)
 .env
+.env.local
 secrets/
-config/
-serviceImpl/
-# application.properties
-modules/auth/security/util/
-modules/auth/controller/
+# Uncomment below if you want to ignore application.properties
+# backend/src/main/resources/application.properties
+backend/src/main/resources/keystore.p12
 .docs/
 .automation/
-*impl*
 uploads/
 
 
